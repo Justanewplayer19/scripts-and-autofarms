@@ -1,3 +1,4 @@
+-- this is an old autoplayer some things no longer work.
 local svc = {}
 local gs = cloneref or function(o) return o end
 local function call(n)
